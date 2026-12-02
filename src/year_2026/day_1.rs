@@ -40,7 +40,7 @@ pub fn day_1() -> i64 {
         .collect();
 
     list_ids.sort();
-    list_ids.reverse();
+    //list_ids.reverse();
 
     list_ids
         .into_iter()
